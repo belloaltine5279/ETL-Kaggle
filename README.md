@@ -44,7 +44,7 @@ Ce projet met en place un **pipeline ETL complet** sur un dataset Kaggle :
 
 ```bash
 # 1. Cloner le repo
-git clone https://github.com/TON-USERNAME/nom-repo.git
+git clone (lien du repo)
 cd nom-repo
 
 # 2. Créer l'environnement virtuel
@@ -55,8 +55,8 @@ environnement_python\Scripts\activate
 
 # 4. Installer les dépendances
 pip install -r requirement.txt
-
-▶️ Utilisation
+```
+##  Utilisation
 bash
 # Lancer le pipeline ETL
 python etl.py
