@@ -11,7 +11,6 @@
 
 ## 📋 Table des matières
 - [Contexte](#contexte)
-- [Architecture](#architecture)
 - [Installation](#installation)
 - [Utilisation](#utilisation)
 - [Fichiers](#fichiers)
@@ -25,17 +24,6 @@ Ce projet met en place un **pipeline ETL complet** sur un dataset Kaggle :
 - **Extract** : ingestion de données brutes (CSV, ZIP)
 - **Transform** : nettoyage, feature engineering, validation
 - **Load** : structuration pour analyse ou modèle ML
-
----
-
-## 🏛️ Architecture
-
-├── etl.py              # Script ETL principal
-├── file.ipynb          # Exploration & prototypage
-├── file.py             # Modules utilitaires
-├── requirement.txt     # Dépendances
-├── input_file/         # Données brutes
-└── Data.zip            # Dataset source (non versionné)
 
 
 ---
