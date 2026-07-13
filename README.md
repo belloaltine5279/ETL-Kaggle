@@ -29,3 +29,37 @@ Ce projet met en place un **pipeline ETL complet** sur un dataset Kaggle :
 ---
 
 ## 🏛️ Architecture
+
+├── etl.py              # Script ETL principal
+├── file.ipynb          # Exploration & prototypage
+├── file.py             # Modules utilitaires
+├── requirement.txt     # Dépendances
+├── input_file/         # Données brutes
+└── Data.zip            # Dataset source (non versionné)
+
+
+---
+
+## 🚀 Installation
+
+```bash
+# 1. Cloner le repo
+git clone https://github.com/TON-USERNAME/nom-repo.git
+cd nom-repo
+
+# 2. Créer l'environnement virtuel
+python -m venv environnement_python
+
+# 3. Activer l'environnement (Windows)
+environnement_python\Scripts\activate
+
+# 4. Installer les dépendances
+pip install -r requirement.txt
+
+▶️ Utilisation
+bash
+# Lancer le pipeline ETL
+python etl.py
+
+# Ou ouvrir le notebook d'exploration
+jupyter notebook file.ipynb
