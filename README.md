@@ -5,7 +5,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-&gt; **Data Engineering** | Extraction, transformation et chargement de données Kaggle avec un pipeline Python automatisé.
+Extraction, transformation et chargement de données Kaggle avec un pipeline Python automatisé.
 
 ---
 
