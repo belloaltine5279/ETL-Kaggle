@@ -1,4 +1,4 @@
-# 🏗️ Pipeline ETL — Projet Kaggle
+# 🏗️ Pipeline ETL (Projet Kaggle)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Pandas](https://img.shields.io/badge/Pandas-2.0+-150458?logo=pandas)
