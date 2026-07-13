@@ -1,0 +1,141 @@
+# ============================================
+# 1. MANIPULATION DE DONNÉES
+# ============================================
+numpy
+pandas
+polars
+pyarrow
+
+# ============================================
+# 2. CONNEXIONS BASES DE DONNÉES (SQL)
+# ============================================
+sqlalchemy
+psycopg2-binary
+mysql-connector-python
+pymysql
+pyodbc
+alembic
+
+# ============================================
+# 3. BASES DE DONNÉES NO SQL
+# ============================================
+pymongo
+redis
+cassandra-driver
+
+# ============================================
+# 4. ORCHESTRATION (Airflow)
+# ============================================
+apache-airflow
+apache-airflow-providers-postgres
+apache-airflow-providers-http
+apache-airflow-providers-docker
+apache-airflow-providers-amazon
+apache-airflow-providers-google
+
+# ============================================
+# 5. ORCHESTRATION (Alternatives légères)
+# ============================================
+prefect
+dagster
+
+# ============================================
+# 6. EXTRACTION DE DONNÉES (ETL / Scraping)
+# ============================================
+requests
+httpx
+beautifulsoup4
+lxml
+selenium
+scrapy
+
+# ============================================
+# 7. FORMATS DE FICHIERS
+# ============================================
+openpyxl
+xlrd
+fastparquet
+pyorc
+avro-python3
+python-pptx
+PyPDF2
+tabula-py
+
+# ============================================
+# 8. STREAMING / MESSAGERIE
+# ============================================
+kafka-python
+confluent-kafka
+celery
+
+# ============================================
+# 9. BIG DATA / SPARK
+# ============================================
+pyspark
+delta-spark
+
+# ============================================
+# 10. CLOUD (AWS / GCP / Azure)
+# ============================================
+boto3
+botocore
+s3fs
+google-cloud-storage
+google-cloud-bigquery
+azure-storage-blob
+azure-identity
+
+# ============================================
+# 11. VALIDATION / QUALITÉ DE DONNÉES
+# ============================================
+great-expectations
+pandera
+dbt-core
+dbt-postgres
+
+# ============================================
+# 12. DOCKER (SDK Python)
+# ============================================
+docker
+
+# ============================================
+# 13. VARIABLES D'ENVIRONNEMENT / CONFIG
+# ============================================
+python-dotenv
+pydantic
+pydantic-settings
+
+# ============================================
+# 14. LOGGING & MONITORING
+# ============================================
+loguru
+structlog
+python-json-logger
+
+# ============================================
+# 15. UTILITAIRES
+# ============================================
+pyyaml
+toml
+click
+tqdm
+rich
+pendulum
+croniter
+
+# ============================================
+# 16. JUPYTER (Développement & Exploration)
+# ============================================
+jupyterlab
+ipykernel
+ipywidgets
+nbformat
+
+# ============================================
+# 17. TESTS
+# ============================================
+pytest
+pytest-cov
+pytest-mock
+faker
+factory-boy
